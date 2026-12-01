@@ -1,0 +1,55 @@
+@use "../utils/index";
+
+.head-form {
+  text-align: center;
+
+  &::before {
+    content: "★";
+    color: index.$accent-color;
+  }
+
+  &::after {
+    content: "★";
+    color: index.$accent-color;
+  }
+}
+
+.data {
+  > label:first-of-type {
+    color: index.$accent-color;
+  }
+}
+
+input,
+textarea {
+  @include index.border(1px, index.$accent-color, 5px);
+  @include index.transition(border-color);
+
+  &:hover,
+  &:focus {
+    outline: none;
+    border-color: index.$input-color;
+  }
+}
+
+input {
+  &::placeholder {
+    color: index.$placeholder-color;
+    font-style: italic;
+  }
+}
+
+.click {
+  @include index.border(2px, transparent, 0);
+  @include index.transition(border-color);
+  @include index.transition(border-radius);
+  background: linear-gradient(#eeff6a, #861abd);
+  cursor: pointer;
+
+  &:hover,
+  &:focus {
+    outline: none;
+    border-color: index.$bottom-border-color;
+    border-radius: 10px;
+  }
+}

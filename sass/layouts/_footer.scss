@@ -1,0 +1,14 @@
+@use "../utils/index";
+
+footer {
+  @extend %page-panel;
+  @include index.border(10px, index.$footer-border-color);
+}
+
+address {
+  @include index.flex($direction: column-reverse, $align: center, $gap: 20px);
+
+  a {
+    display: block;
+  }
+}

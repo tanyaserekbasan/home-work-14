@@ -1,0 +1,22 @@
+@use "../utils/index";
+
+table {
+  border-collapse: collapse;
+}
+
+th,
+td {
+  @include index.border(1px, index.$accent-color);
+}
+
+th {
+  text-align: center;
+}
+
+.without-border-bottom {
+  border-bottom: none;
+}
+
+.without-border-top {
+  border-top: none;
+}

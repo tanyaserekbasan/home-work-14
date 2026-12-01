@@ -1,0 +1,19 @@
+@use "../utils/index";
+
+#goals {
+  color: index.$goals-color;
+  background-color: index.$goals-bg-color;
+}
+
+.goals-list {
+  @include index.flex($direction: column, $align: center, $gap: 10px);
+}
+
+#goals {
+  .goals-list {
+    li:first-child {
+      font-style: italic;
+      color: yellow;
+    }
+  }
+}

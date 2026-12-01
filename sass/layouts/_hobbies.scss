@@ -1,0 +1,13 @@
+@use "../utils/index";
+
+.hobbies-list {
+  @include index.flex($justify: space-around, $wrap: wrap);
+
+  li {
+    &:first-child,
+    &:nth-child(3) {
+      text-decoration: underline;
+      font-weight: index.$bold-weight;
+    }
+  }
+}

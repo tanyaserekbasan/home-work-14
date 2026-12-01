@@ -1,0 +1,30 @@
+@use "../utils/index";
+
+header {
+  @extend %page-panel;
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+  border: index.$header-border-color;
+  animation: appearance 1s ease-out;
+
+  h1 {
+    color: index.$accent-color;
+    margin-bottom: 10px;
+
+    &::before {
+      content: "★ ";
+      @extend %star;
+    }
+
+    &::after {
+      content: " ★";
+      @extend %star;
+    }
+  }
+}
+
+nav ul {
+  @include index.flex($justify: center, $gap: 50px);
+  list-style: none;
+}

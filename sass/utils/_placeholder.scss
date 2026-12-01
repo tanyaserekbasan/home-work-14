@@ -1,0 +1,18 @@
+@use './vars';
+
+%reset-spacing {
+  margin: 0;
+  padding: 0;
+}
+
+%page-panel {
+  text-align: center;
+  background-color: vars.$bg-color;
+  padding: 10px 0;
+}
+
+%star {
+  color: vars.$accent-color;
+  display: inline-block;
+  animation: increase 1s infinite;
+}
