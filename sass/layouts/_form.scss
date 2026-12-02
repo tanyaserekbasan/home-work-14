@@ -23,7 +23,7 @@
 input,
 textarea {
   @include index.border(1px, index.$accent-color, 5px);
-  @include index.transition(border-color);
+  transition: border-color 300ms linear;
 
   &:hover,
   &:focus {
@@ -38,4 +38,3 @@ input {
     font-style: italic;
   }
 }
-
