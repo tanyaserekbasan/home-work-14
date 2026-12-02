@@ -29,17 +29,13 @@ header h1::before, header h1::after {
 }
 
 a:link, a:visited {
-  transition: color 300ms linear;
-  transition: background-color 300ms linear;
-  transition: border-radius 300ms linear;
-  transition: text-decoration-color 300ms linear;
-  transition: text-underline-offset 300ms linear;
   text-decoration-color: transparent;
   text-decoration-thickness: 2px;
   text-underline-offset: 4px;
   color: rgb(90, 72, 251);
   font-size: 30px;
   font-weight: 700;
+  transition: color 300ms linear, background-color 300ms linear, border-radius 300ms linear, text-decoration-color 300ms linear, text-underline-offset 300ms linear;
 }
 a:hover, a:focus {
   text-decoration-color: #1637bb;

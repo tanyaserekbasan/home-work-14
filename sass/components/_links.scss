@@ -3,17 +3,18 @@
 a {
   &:link,
   &:visited {
-    @include index.transition(color);
-    @include index.transition(background-color);
-    @include index.transition(border-radius);
-    @include index.transition(text-decoration-color);
-    @include index.transition(text-underline-offset);
     text-decoration-color: transparent;
     text-decoration-thickness: 2px;
     text-underline-offset: 4px;
     color: index.$link-color;
     font-size: 30px;
     font-weight: index.$bold-weight;
+    transition:
+      color 300ms linear,
+      background-color 300ms linear,
+      border-radius 300ms linear,
+      text-decoration-color 300ms linear,
+      text-underline-offset 300ms linear;
   }
 
   &:hover,

@@ -2,8 +2,8 @@
 
 .click {
   @include index.border(2px, transparent, 0);
-  @include index.transition(border-color);
-  @include index.transition(border-radius);
+  transition: border-color 300ms linear;
+  transition: border-radius 300ms linear;
   background: linear-gradient(#eeff6a, #861abd);
   cursor: pointer;
 
