@@ -1,0 +1,22 @@
+@use "../utils/index";
+
+.photo-wrapper {
+  position: relative;
+  margin-bottom: 15px;
+
+  img {
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+  }
+}
+
+.photo-title {
+  position: absolute;
+  bottom: 20px;
+  right: 10px;
+  background-color: index.$title-background-title;
+  padding: 5px 10px;
+  font-weight: index.$bold-weight;
+  border-radius: 4px;
+}

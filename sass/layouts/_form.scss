@@ -39,17 +39,3 @@ input {
   }
 }
 
-.click {
-  @include index.border(2px, transparent, 0);
-  @include index.transition(border-color);
-  @include index.transition(border-radius);
-  background: linear-gradient(#eeff6a, #861abd);
-  cursor: pointer;
-
-  &:hover,
-  &:focus {
-    outline: none;
-    border-color: index.$bottom-border-color;
-    border-radius: 10px;
-  }
-}

@@ -1,0 +1,27 @@
+@use "../utils/index";
+
+a {
+  &:link,
+  &:visited {
+    @include index.transition(color);
+    @include index.transition(background-color);
+    @include index.transition(border-radius);
+    @include index.transition(text-decoration-color);
+    @include index.transition(text-underline-offset);
+    text-decoration-color: transparent;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    color: index.$link-color;
+    font-size: 30px;
+    font-weight: index.$bold-weight;
+  }
+
+  &:hover,
+  &:focus {
+    text-decoration-color: index.$accent-color;
+    text-underline-offset: 8px;
+    color: index.$accent-color;
+    background-color: index.$bg-color-link;
+    border-radius: 10px;
+  }
+}

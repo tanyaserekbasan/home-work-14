@@ -20,6 +20,14 @@ header h1::before, header h1::after {
   animation: increase 1s infinite;
 }
 
+.container {
+  max-width: 1400px;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 a:link, a:visited {
   transition: color 300ms linear;
   transition: background-color 300ms linear;
@@ -39,6 +47,40 @@ a:hover, a:focus {
   color: #1637bb;
   background-color: #fafafa;
   border-radius: 10px;
+}
+
+.click {
+  border: 2px solid transparent;
+  border-radius: 0;
+  transition: border-color 300ms linear;
+  transition: border-radius 300ms linear;
+  background: linear-gradient(#eeff6a, #861abd);
+  cursor: pointer;
+}
+.click:hover, .click:focus {
+  outline: none;
+  border-color: #61385e;
+  border-radius: 10px;
+}
+
+.photo-wrapper {
+  position: relative;
+  margin-bottom: 15px;
+}
+.photo-wrapper img {
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+}
+
+.photo-title {
+  position: absolute;
+  bottom: 20px;
+  right: 10px;
+  background-color: rgba(236, 240, 242, 0.631372549);
+  padding: 5px 10px;
+  font-weight: 700;
+  border-radius: 4px;
 }
 
 ul {
@@ -62,14 +104,6 @@ section {
 }
 section p:not(:last-child) {
   margin-bottom: 15px;
-}
-
-.container {
-  max-width: 1400px;
-  padding-left: 15px;
-  padding-right: 15px;
-  margin-left: auto;
-  margin-right: auto;
 }
 
 header {
@@ -125,26 +159,6 @@ h2 + p {
 .about {
   color: #6f0a68;
   text-align: right;
-}
-
-.photo-wrapper {
-  position: relative;
-  margin-bottom: 15px;
-}
-.photo-wrapper img {
-  max-width: 100%;
-  width: 100%;
-  height: auto;
-}
-
-.photo-title {
-  position: absolute;
-  bottom: 20px;
-  right: 10px;
-  background-color: rgba(236, 240, 242, 0.631372549);
-  padding: 5px 10px;
-  font-weight: 700;
-  border-radius: 4px;
 }
 
 .hobbies-list {
@@ -207,20 +221,6 @@ textarea:focus {
 input::placeholder {
   color: #888888;
   font-style: italic;
-}
-
-.click {
-  border: 2px solid transparent;
-  border-radius: 0;
-  transition: border-color 300ms linear;
-  transition: border-radius 300ms linear;
-  background: linear-gradient(#eeff6a, #861abd);
-  cursor: pointer;
-}
-.click:hover, .click:focus {
-  outline: none;
-  border-color: #61385e;
-  border-radius: 10px;
 }
 
 table {
